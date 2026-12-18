@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Sai Teja 👋
 
-<!--
-**sai-pixel1/sai-pixel1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Architect / Full-Stack & AI Agent Developer** based in Bengaluru, India.
 
-Here are some ideas to get you started:
+I have 7 years of experience building full-stack and AI systems, and this profile is where I share open source contributions and personal projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Open source
+
+- Contributing to [AsyncAPI](https://github.com/asyncapi) and exploring the event-driven API ecosystem.
+
+## Personal projects
+
+- **FrontDesk AI** — coming soon.
+
+## Stack & interests
+
+- **Backend & frontend:** FastAPI, React
+- **Data:** PostgreSQL, MongoDB
+- **Cloud:** Azure, AWS, GCP
+- **AI:** AI agents, Claude agents, ontology-driven systems
+
+I use AI-assisted development workflows, with code reviewed and tested before it ships.
+
+## Contact
+
+[GitHub](https://github.com/sai-pixel1) · [Contra](https://contra.com/sai_teja_8g88zs70/work)
